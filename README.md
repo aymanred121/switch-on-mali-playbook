@@ -50,4 +50,4 @@ Test phone: Dimensity 9300+, Immortalis-G720 MC12, Arm driver r44p1, Vulkan 1.3.
 
 ## What is not here
 
-No games, keys, firmware, saves, shader packs or recompiled game code. You need your own legally dumped copy of each game. See [LICENSING.md](LICENSING.md) for the patches and for why the Marvel port is described but not shipped.
+No games, keys, firmware, saves, shader packs or recompiled game code. You need your own legally dumped copy of each game. The guides are licensed under [CC BY 4.0](LICENSE). See [LICENSING.md](LICENSING.md) for the patches and for why the Marvel port is described but not shipped.
