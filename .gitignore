@@ -1,0 +1,13 @@
+# never commit game data, keys, shaders, captures or saves
+*.nsp
+*.xci
+*.nca
+*.nup
+*.keys
+*.sav
+*.lib
+*.nvncap
+*.rec
+*.apk
+*.log
+.DS_Store
